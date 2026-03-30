@@ -1,0 +1,203 @@
+{
+  "sidebar": {
+    "role": "Frontend Developer",
+    "nav": {
+      "home": "Home",
+      "about": "About",
+      "projects": "Projects",
+      "creations": "Creations",
+      "achievements": "Achievements"
+    },
+    "download_cv": "Download CV",
+    "badge": {
+      "collaborate": "Let's Collaborate",
+      "hire": "Hire Me"
+    }
+  },
+  "home": {
+    "greeting": "Hi, I'm",
+    "badges": {
+      "location": "Bandar Lampung, ID",
+      "role": "Web & Mobile Developer"
+    },
+    "description": "A passionate developer focused on building intuitive, high-performance web and mobile applications. I specialize in bridging the gap between robust engineering and seamless UI/UX design. By embracing modern tech stacks and AI-assisted workflows, I transform complex ideas into elegant, functional digital experiences. Beyond the code, I actively share my development journey and tech insights with the community.",
+    "featured_project": "Featured Project",
+    "view_all": "View All",
+    "recent_highlights": "Recent Highlights"
+  },
+  "about": {
+    "title": "About Me",
+    "subtitle": "A glimpse into my background, experience, and education.",
+    "intro": {
+      "title": "Who am I?",
+      "description": [
+        "Hello! I'm Muhammad Sajid Izzulhaq, an enthusiastic Frontend Developer currently in my 4th semester at Universitas Teknokrat Indonesia. My journey in tech is driven by a deep curiosity for building interactive, user-centric web and mobile applications.",
+        "I heavily embrace modern development workflows, including AI-assisted coding, to rapidly turn ideas into reality.",
+        "Beyond the screen, I'm passionate about continuous learning—currently expanding my conversational skills in English and Japanese—and I love documenting my coding journey and sharing knowledge through my TikTok content."
+      ]
+    },
+    "organization_section": {
+      "title": "Organizational Experience",
+      "name": "Protek Web Organization",
+      "role": "Kadiv Tutor",
+      "period": "2024 - Present",
+      "location": "Universitas Teknokrat Indonesia",
+      "description": "Actively participating in the organization's activities and serving as a tutor to help peers grasp web development concepts. Contributed to internal technical projects, including the development of a web-based attendance application to streamline organizational operations.",
+      "view_detail": "View Detail",
+      "hide_detail": "Hide Detail",
+      "journey_title": "Role Progression",
+      "journey": [
+        { "role": "Member", "period": "2024" },
+        { "role": "Kadiv Tutor", "period": "2024 - Present" }
+      ],
+      "skills_title": "Skills & Activities Learned",
+      "skills": [
+        "HTML, CSS & JavaScript Fundamentals",
+        "React.js & Next.js Framework",
+        "Tailwind CSS Styling",
+        "Git & GitHub Collaboration",
+        "REST API Integration",
+        "Team Project Management",
+        "Public Speaking & Tutoring"
+      ]
+    },
+    "education_section": {
+      "title": "Education",
+      "uni": {
+        "name": "Universitas Teknokrat Indonesia",
+        "role": "Undergraduate Student",
+        "period": "2024 - 2028 (Expected)",
+        "location": "Bandar Lampung, ID",
+        "description": "Currently in my 4th semester, building a strong foundation in computer science and software engineering. Actively applying theoretical knowledge to practical projects, such as building personal scheduling web apps and learning mobile programming with Flutter."
+      },
+      "smk": {
+        "name": "SMK Negeri 4 Bandar Lampung",
+        "role": "Vocational Student",
+        "period": "2021 - 2024",
+        "location": "Bandar Lampung, ID",
+        "description": "Explored early software engineering fundamentals, focusing on web development (HTML, CSS, JS) and basic algorithm logic. This period laid the foundation for my passion in coding."
+      }
+    }
+  },
+  "projects": {
+    "title": "My Projects",
+    "subtitle": "A collection of web and mobile applications I've built, exploring different tech stacks and solving real-world problems.",
+    "filters": {
+      "all": "All",
+      "types": {
+        "web": "Web",
+        "mobile": "Mobile"
+      },
+      "categories": {
+        "personal": "Personal Project",
+        "competition": "Competition"
+      }
+    },
+    "empty_state": "Ongoing... Currently in development.",
+    "list": [
+      {
+        "title": "Organization Attendance System",
+        "typeId": "web",
+        "categoryId": "personal",
+        "type": "Fullstack Web App",
+        "description": "A modern attendance management system built to easily track and manage organization members' presence in real-time.",
+        "tech": ["Next.js", "Tailwind", "Supabase"],
+        "link": "https://syzen-hotel.vercel.app",
+        "github": "https://github.com/izzulhaq/syzen-hotel",
+        "image": "/images/projects/project_1.png"
+      },
+      {
+        "title": "Smart Money Tracker V2",
+        "typeId": "web",
+        "categoryId": "personal",
+        "type": "Finance Tool",
+        "description": "The second iteration of a smart personal finance tracker, upgraded with Supabase for robust data management and a highly responsive frontend.",
+        "tech": ["React.js", "Tailwind", "Supabase"],
+        "link": "https://fintrack.izzulhaq.my.id",
+        "github": "https://github.com/izzulhaq/fintrack",
+        "image": "/images/projects/project_2.png"
+      },
+      {
+        "title": "Course Data Entry System",
+        "typeId": "web",
+        "categoryId": "personal",
+        "type": "Academic Tool",
+        "description": "A dynamic web application designed to help university students input, manage, and organize their college course schedules efficiently.",
+        "tech": ["React.js", "Tailwind", "Vite"],
+        "link": "https://sajid-portfolio.vercel.app",
+        "github": "https://github.com/izzulhaq/portfolio-dashboard",
+        "image": "/images/projects/project_3.png"
+      },
+      {
+        "title": "Smart Money Tracker V1",
+        "typeId": "web",
+        "categoryId": "personal",
+        "type": "Finance Tool",
+        "description": "The initial version of my financial tracking application, utilizing Firebase for real-time database management and user authentication.",
+        "tech": ["React.js", "Tailwind", "Firebase"],
+        "link": "https://fintrack-v1.vercel.app",
+        "github": "https://github.com/izzulhaq/fintrack-v1",
+        "image": "/images/projects/project_4.png"
+      },
+      {
+        "title": "Web Portfolio V2",
+        "typeId": "web",
+        "categoryId": "personal",
+        "type": "Frontend Design",
+        "description": "An upgraded personal portfolio website featuring interactive UI/UX and seamless animations to showcase my development journey.",
+        "tech": ["React.js", "Tailwind", "Vite", "Firebase"],
+        "link": "https://sajid-v2.vercel.app",
+        "github": "https://github.com/izzulhaq/sajid-v2",
+        "image": "/images/projects/project_5.png"
+      },
+      {
+        "title": "Web Portfolio V1",
+        "typeId": "web",
+        "categoryId": ["personal", "competition"],
+        "type": "Frontend Design",
+        "description": "My very first personal developer portfolio, designed from scratch to showcase my early web development skills and projects.",
+        "tech": ["React.js", "Tailwind", "Vite"],
+        "link": "https://sajid-v1.vercel.app",
+        "github": "https://github.com/izzulhaq/sajid-v1",
+        "image": "/images/projects/project_6.png"
+      }
+    ]
+  },
+  "achievements": {
+    "title": "Certificates & Achievements",
+    "subtitle": "A collection of my certifications, bootcamp graduations, and awards showcasing my continuous learning journey.",
+    "search_placeholder": "Search certificates by name or issuer...",
+    "empty_search": "No certificates found matching your search.",
+    "empty_state": "Coming soon...",
+    "filters": {
+      "all": "All",
+      "categories": {
+        "course": "Course",
+        "bootcamp": "Bootcamp",
+        "competition": "Competition"
+      }
+    },
+    "list": [
+      {
+        "title": "Menjadi Front-End Web Developer Expert",
+        "issuer": "Dicoding Indonesia",
+        "date": "2024",
+        "categoryId": "course",
+        "image": "",
+        "link": "#"
+      },
+      {
+        "title": "Studi Independen Bersertifikat Kampus Merdeka",
+        "issuer": "Dicoding Indonesia",
+        "date": "2024",
+        "categoryId": "bootcamp",
+        "image": "",
+        "link": "#"
+      }
+    ]
+  },
+  "creations": {
+    "title": "Creations",
+    "subtitle": "A collection of my educational TikTok videos, tutorials, and tech content."
+  }
+}

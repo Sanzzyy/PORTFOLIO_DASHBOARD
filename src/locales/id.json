@@ -1,0 +1,203 @@
+{
+  "sidebar": {
+    "role": "Pengembang Frontend",
+    "nav": {
+      "home": "Beranda",
+      "about": "Tentang",
+      "projects": "Proyek",
+      "creations": "Karya",
+      "achievements": "Pencapaian"
+    },
+    "download_cv": "Unduh CV",
+    "badge": {
+      "collaborate": "Ayo Kolaborasi",
+      "hire": "Rekrut Saya"
+    }
+  },
+  "home": {
+    "greeting": "Halo, Saya",
+    "badges": {
+      "location": "Bandar Lampung, ID",
+      "role": "Pengembang Web & Mobile"
+    },
+    "description": "Seorang pengembang yang bersemangat, berfokus pada pembuatan aplikasi web dan seluler yang intuitif dan berkinerja tinggi. Saya mengkhususkan diri dalam menjembatani kesenjangan antara rekayasa perangkat lunak yang tangguh dan desain UI/UX yang mulus. Dengan teknologi modern dan alur kerja AI, saya mengubah ide kompleks menjadi pengalaman digital yang elegan. Di luar ngoding, saya aktif berbagi perjalanan pengembangan dan wawasan teknologi dengan komunitas.",
+    "featured_project": "Proyek Unggulan",
+    "view_all": "Lihat Semua",
+    "recent_highlights": "Sorotan Terbaru"
+  },
+  "about": {
+    "title": "Tentang Saya",
+    "subtitle": "Sekilas tentang latar belakang, pengalaman, dan pendidikan saya.",
+    "intro": {
+      "title": "Siapa saya?",
+      "description": [
+        "Halo! Saya Muhammad Sajid Izzulhaq, seorang Frontend Developer yang antusias dan saat ini sedang menempuh semester 4 di Universitas Teknokrat Indonesia. Perjalanan saya di dunia teknologi didorong oleh rasa ingin tahu yang mendalam untuk membangun aplikasi web dan seluler yang interaktif dan berpusat pada pengguna.",
+        "Saya sangat merangkul alur kerja pengembangan modern, termasuk coding berbantuan AI, untuk mengubah ide menjadi kenyataan dengan cepat.",
+        "Di luar layar, saya bersemangat tentang pembelajaran berkelanjutan—saat ini sedang mengasah kemampuan percakapan dalam bahasa Inggris dan Jepang—dan saya senang mendokumentasikan perjalanan coding saya serta berbagi pengetahuan melalui konten TikTok saya."
+      ]
+    },
+    "organization_section": {
+      "title": "Pengalaman Organisasi",
+      "name": "Protek Web Organization",
+      "role": "Kadiv Tutor",
+      "period": "2024 - Sekarang",
+      "location": "Universitas Teknokrat Indonesia",
+      "description": "Berperan aktif dalam kegiatan organisasi dan menjadi tutor untuk membantu rekan-rekan memahami konsep pengembangan web. Berkontribusi pada proyek teknis internal, termasuk pengembangan aplikasi presensi berbasis web untuk merampingkan operasional organisasi.",
+      "view_detail": "Lihat Detail",
+      "hide_detail": "Sembunyikan Detail",
+      "journey_title": "Perjalanan Jabatan",
+      "journey": [
+        { "role": "Anggota", "period": "2024" },
+        { "role": "Kadiv Tutor", "period": "2024 - Sekarang" }
+      ],
+      "skills_title": "Keahlian & Aktivitas yang Dipelajari",
+      "skills": [
+        "Dasar HTML, CSS & JavaScript",
+        "Framework React.js & Next.js",
+        "Styling Tailwind CSS",
+        "Kolaborasi Git & GitHub",
+        "Integrasi REST API",
+        "Manajemen Proyek Tim",
+        "Public Speaking & Tutoring"
+      ]
+    },
+    "education_section": {
+      "title": "Pendidikan",
+      "uni": {
+        "name": "Universitas Teknokrat Indonesia",
+        "role": "Mahasiswa S1",
+        "period": "2024 - 2028 (Diharapkan)",
+        "location": "Bandar Lampung, ID",
+        "description": "Saat ini berada di semester 4, membangun landasan yang kuat dalam ilmu komputer dan rekayasa perangkat lunak. Aktif menerapkan pengetahuan teoritis ke dalam proyek praktis, seperti membangun aplikasi web penjadwalan pribadi dan mempelajari pemrograman seluler dengan Flutter."
+      },
+      "smk": {
+        "name": "SMK Negeri 4 Bandar Lampung",
+        "role": "Siswa Kejuruan",
+        "period": "2021 - 2024",
+        "location": "Bandar Lampung, ID",
+        "description": "Mengeksplorasi dasar-dasar awal rekayasa perangkat lunak, berfokus pada pengembangan web (HTML, CSS, JS) dan logika algoritma dasar. Masa ini menjadi landasan bagi hasrat saya dalam dunia coding."
+      }
+    }
+  },
+  "projects": {
+    "title": "Proyek Saya",
+    "subtitle": "Kumpulan aplikasi web dan seluler yang telah saya bangun, menjelajahi berbagai teknologi dan menyelesaikan masalah dunia nyata.",
+    "filters": {
+      "all": "Semua",
+      "types": {
+        "web": "Web",
+        "mobile": "Mobile"
+      },
+      "categories": {
+        "personal": "Proyek Pribadi",
+        "competition": "Lomba"
+      }
+    },
+    "empty_state": "Sedang dikerjakan... Segera hadir.",
+    "list": [
+      {
+        "title": "Sistem Absensi Organisasi",
+        "typeId": "web",
+        "categoryId": "personal",
+        "type": "Fullstack Web App",
+        "description": "Sistem manajemen absensi modern yang dibangun untuk melacak dan mengelola kehadiran anggota organisasi secara real-time dengan mudah.",
+        "tech": ["Next.js", "Tailwind", "Supabase"],
+        "link": "https://syzen-hotel.vercel.app",
+        "github": "https://github.com/izzulhaq/syzen-hotel",
+        "image": "/images/projects/project_1.png"
+      },
+      {
+        "title": "Sistem Pencatat Uang Pintar V2",
+        "typeId": "web",
+        "categoryId": "personal",
+        "type": "Finance Tool",
+        "description": "Iterasi kedua dari pelacak keuangan pribadi cerdas, ditingkatkan dengan Supabase untuk manajemen data yang kuat dan frontend yang sangat responsif.",
+        "tech": ["React.js", "Tailwind", "Supabase"],
+        "link": "https://fintrack.izzulhaq.my.id",
+        "github": "https://github.com/izzulhaq/fintrack",
+        "image": "/images/projects/project_2.png"
+      },
+      {
+        "title": "Sistem Input Data MataKuliah",
+        "typeId": "web",
+        "categoryId": "personal",
+        "type": "Academic Tool",
+        "description": "Aplikasi web dinamis yang dirancang untuk membantu mahasiswa menginput, mengelola, dan menyusun jadwal perkuliahan mereka secara efisien.",
+        "tech": ["React.js", "Tailwind", "Vite"],
+        "link": "https://sajid-portfolio.vercel.app",
+        "github": "https://github.com/izzulhaq/portfolio-dashboard",
+        "image": "/images/projects/project_3.png"
+      },
+      {
+        "title": "Sistem Pencatat Uang Pintar V1",
+        "typeId": "web",
+        "categoryId": "personal",
+        "type": "Finance Tool",
+        "description": "Versi awal dari aplikasi pelacakan keuangan saya, menggunakan Firebase untuk manajemen database real-time dan autentikasi pengguna.",
+        "tech": ["React.js", "Tailwind", "Firebase"],
+        "link": "https://fintrack-v1.vercel.app",
+        "github": "https://github.com/izzulhaq/fintrack-v1",
+        "image": "/images/projects/project_4.png"
+      },
+      {
+        "title": "Web Portfolio V2",
+        "typeId": "web",
+        "categoryId": "personal",
+        "type": "Frontend Design",
+        "description": "Situs web portofolio pribadi yang ditingkatkan menampilkan UI/UX interaktif dan animasi yang mulus untuk memamerkan perjalanan pengembangan saya.",
+        "tech": ["React.js", "Tailwind", "Vite", "Firebase"],
+        "link": "https://sajid-v2.vercel.app",
+        "github": "https://github.com/izzulhaq/sajid-v2",
+        "image": "/images/projects/project_5.png"
+      },
+      {
+        "title": "Web Portfolio V1",
+        "typeId": "web",
+        "categoryId": ["personal", "competition"],
+        "type": "Frontend Design",
+        "description": "Portofolio pengembang pribadi pertama saya, dirancang dari awal untuk memamerkan keterampilan dan proyek pengembangan web awal saya.",
+        "tech": ["React.js", "Tailwind", "Vite"],
+        "link": "https://sajid-v1.vercel.app",
+        "github": "https://github.com/izzulhaq/sajid-v1",
+        "image": "/images/projects/project_6.png"
+      }
+    ]
+  },
+  "achievements": {
+    "title": "Sertifikat & Pencapaian",
+    "subtitle": "Kumpulan sertifikasi, kelulusan bootcamp, dan penghargaan yang menunjukkan perjalanan belajar saya.",
+    "search_placeholder": "Cari sertifikat atau penerbit...",
+    "empty_search": "Tidak ada sertifikat yang cocok dengan pencarian Anda.",
+    "empty_state": "Segera hadir...",
+    "filters": {
+      "all": "Semua",
+      "categories": {
+        "course": "Kursus",
+        "bootcamp": "Bootcamp",
+        "competition": "Lomba"
+      }
+    },
+    "list": [
+      {
+        "title": "Menjadi Front-End Web Developer Expert",
+        "issuer": "Dicoding Indonesia",
+        "date": "2024",
+        "categoryId": "course",
+        "image": "",
+        "link": "#"
+      },
+      {
+        "title": "Studi Independen Bersertifikat Kampus Merdeka",
+        "issuer": "Dicoding Indonesia",
+        "date": "2024",
+        "categoryId": "bootcamp",
+        "image": "",
+        "link": "#"
+      }
+    ]
+  },
+  "creations": {
+    "title": "Kreasi",
+    "subtitle": "Kumpulan video edukasi TikTok, tutorial, dan konten seputar teknologi buatan saya."
+  }
+}
